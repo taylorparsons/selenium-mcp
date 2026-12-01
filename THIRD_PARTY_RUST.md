@@ -19,7 +19,7 @@ for the upstream browser, MCP, model, database and media projects.
 | [`allocator-api2`](https://crates.io/crates/allocator-api2/0.2.21) | 0.2.21 | Zakarum | MIT OR Apache-2.0 | [upstream](https://github.com/zakarumych/allocator-api2) |
 | [`annotate-snippets`](https://crates.io/crates/annotate-snippets/0.12.17) | 0.12.17 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-lang/annotate-snippets-rs) |
 | [`anstyle`](https://crates.io/crates/anstyle/1.0.14) | 1.0.14 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-cli/anstyle.git) |
-| [`anyhow`](https://crates.io/crates/anyhow/1.0.104) | 1.0.104 | David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/dtolnay/anyhow) |
+| [`anyhow`](https://crates.io/crates/anyhow/1.0.105) | 1.0.105 | David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/dtolnay/anyhow) |
 | [`arbitrary`](https://crates.io/crates/arbitrary/1.5.0) | 1.5.0 | The Rust-Fuzz Project Developers, Nick Fitzgerald, Manish Goregaokar, Simonas Kazlauskas, Brian L. Troutwine, Corey Farwell | MIT OR Apache-2.0 | [upstream](https://github.com/rust-fuzz/arbitrary/) |
 | [`arc-swap`](https://crates.io/crates/arc-swap/1.9.3) | 1.9.3 | Michal 'vorner' Vaner | MIT OR Apache-2.0 | [upstream](https://github.com/vorner/arc-swap) |
 | [`arg_enum_proc_macro`](https://crates.io/crates/arg_enum_proc_macro/0.3.4) | 0.3.4 | Luca Barbato | MIT | [upstream](https://github.com/lu-zero/arg_enum_proc_macro) |
