@@ -110,7 +110,7 @@ for the upstream browser, MCP, model, database and media projects.
 | [`fastrand`](https://crates.io/crates/fastrand/2.5.0) | 2.5.0 | Stjepan Glavina | Apache-2.0 OR MIT | [upstream](https://github.com/smol-rs/fastrand) |
 | [`fax`](https://crates.io/crates/fax/0.2.7) | 0.2.7 | Sebastian K | MIT | [upstream](https://github.com/pdf-rs/fax) |
 | [`fdeflate`](https://crates.io/crates/fdeflate/0.3.7) | 0.3.7 | The image-rs Developers | MIT OR Apache-2.0 | [upstream](https://github.com/image-rs/fdeflate) |
-| [`ffmpeg-sidecar`](https://crates.io/crates/ffmpeg-sidecar/2.7.0) | 2.7.0 | Nathan Babcock | MIT | [upstream](https://github.com/nathanbabcock/ffmpeg-sidecar) |
+| [`ffmpeg-sidecar`](https://crates.io/crates/ffmpeg-sidecar/2.7.1) | 2.7.1 | Nathan Babcock | MIT | [upstream](https://github.com/nathanbabcock/ffmpeg-sidecar) |
 | [`filetime`](https://crates.io/crates/filetime/0.2.29) | 0.2.29 | Alex Crichton | MIT/Apache-2.0 | [upstream](https://github.com/alexcrichton/filetime) |
 | [`find-msvc-tools`](https://crates.io/crates/find-msvc-tools/0.1.15) | 0.1.15 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-lang/cc-rs) |
 | [`flate2`](https://crates.io/crates/flate2/1.1.10) | 1.1.10 | Alex Crichton, Josh Triplett | MIT OR Apache-2.0 | [upstream](https://github.com/rust-lang/flate2-rs) |
