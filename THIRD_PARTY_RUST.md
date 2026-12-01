@@ -17,7 +17,6 @@ for the upstream browser, MCP, model, database and media projects.
 | [`aligned`](https://crates.io/crates/aligned/0.4.3) | 0.4.3 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-embedded-community/aligned) |
 | [`aligned-vec`](https://crates.io/crates/aligned-vec/0.6.4) | 0.6.4 | sarah | MIT | [upstream](https://github.com/sarah-ek/aligned-vec/) |
 | [`allocator-api2`](https://crates.io/crates/allocator-api2/0.2.21) | 0.2.21 | Zakarum | MIT OR Apache-2.0 | [upstream](https://github.com/zakarumych/allocator-api2) |
-| [`android_system_properties`](https://crates.io/crates/android_system_properties/0.1.6) | 0.1.6 | Nicolas Silva | MIT OR Apache-2.0 | [upstream](https://github.com/nical/android_system_properties) |
 | [`annotate-snippets`](https://crates.io/crates/annotate-snippets/0.12.17) | 0.12.17 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-lang/annotate-snippets-rs) |
 | [`anstyle`](https://crates.io/crates/anstyle/1.0.14) | 1.0.14 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/rust-cli/anstyle.git) |
 | [`anyhow`](https://crates.io/crates/anyhow/1.0.104) | 1.0.104 | David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/dtolnay/anyhow) |
@@ -151,8 +150,6 @@ for the upstream browser, MCP, model, database and media projects.
 | [`hyper-rustls`](https://crates.io/crates/hyper-rustls/0.27.10) | 0.27.10 | Not declared in crate metadata | Apache-2.0 OR ISC OR MIT | [upstream](https://github.com/rustls/hyper-rustls) |
 | [`hyper-tls`](https://crates.io/crates/hyper-tls/0.6.0) | 0.6.0 | Sean McArthur | MIT/Apache-2.0 | [upstream](https://github.com/hyperium/hyper-tls) |
 | [`hyper-util`](https://crates.io/crates/hyper-util/0.1.21) | 0.1.21 | Sean McArthur | MIT | [upstream](https://github.com/hyperium/hyper-util) |
-| [`iana-time-zone`](https://crates.io/crates/iana-time-zone/0.1.65) | 0.1.65 | Andrew Straw, René Kijewski, Ryan Lopopolo | MIT OR Apache-2.0 | [upstream](https://github.com/strawlab/iana-time-zone) |
-| [`iana-time-zone-haiku`](https://crates.io/crates/iana-time-zone-haiku/0.1.2) | 0.1.2 | René Kijewski | MIT OR Apache-2.0 | [upstream](https://github.com/strawlab/iana-time-zone) |
 | [`icu_collections`](https://crates.io/crates/icu_collections/2.3.0) | 2.3.0 | The ICU4X Project Developers | Unicode-3.0 | [upstream](https://github.com/unicode-org/icu4x) |
 | [`icu_locale_core`](https://crates.io/crates/icu_locale_core/2.3.0) | 2.3.0 | The ICU4X Project Developers | Unicode-3.0 | [upstream](https://github.com/unicode-org/icu4x) |
 | [`icu_normalizer`](https://crates.io/crates/icu_normalizer/2.3.0) | 2.3.0 | The ICU4X Project Developers | Unicode-3.0 | [upstream](https://github.com/unicode-org/icu4x) |
@@ -172,6 +169,9 @@ for the upstream browser, MCP, model, database and media projects.
 | [`ipnet`](https://crates.io/crates/ipnet/2.12.2) | 2.12.2 | Kris Price | MIT OR Apache-2.0 | [upstream](https://github.com/krisprice/ipnet) |
 | [`itertools`](https://crates.io/crates/itertools/0.14.0) | 0.14.0 | bluss | MIT OR Apache-2.0 | [upstream](https://github.com/rust-itertools/itertools) |
 | [`itoa`](https://crates.io/crates/itoa/1.0.18) | 1.0.18 | David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/dtolnay/itoa) |
+| [`jiff`](https://crates.io/crates/jiff/1.0.3) | 1.0.3 | Andrew Gallant | Unlicense OR MIT | [upstream](https://github.com/BurntSushi/jiff) |
+| [`jiff-core`](https://crates.io/crates/jiff-core/1.0.2) | 1.0.2 | Andrew Gallant | Unlicense OR MIT | [upstream](https://github.com/BurntSushi/jiff) |
+| [`jiff-static`](https://crates.io/crates/jiff-static/1.0.3) | 1.0.3 | Andrew Gallant | Unlicense OR MIT | [upstream](https://github.com/BurntSushi/jiff) |
 | [`jni`](https://crates.io/crates/jni/0.22.4) | 0.22.4 | jni team | MIT OR Apache-2.0 | [upstream](https://github.com/jni-rs/jni-rs) |
 | [`jni-macros`](https://crates.io/crates/jni-macros/0.22.4) | 0.22.4 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/jni-rs/jni-rs) |
 | [`jni-sys`](https://crates.io/crates/jni-sys/0.4.1) | 0.4.1 | Steven Fackler, Robert Bragg | MIT OR Apache-2.0 | [upstream](https://github.com/jni-rs/jni-sys) |
@@ -287,8 +287,8 @@ for the upstream browser, MCP, model, database and media projects.
 | [`reqwest`](https://crates.io/crates/reqwest/0.13.5) | 0.13.5 | Sean McArthur | MIT OR Apache-2.0 | [upstream](https://github.com/seanmonstar/reqwest) |
 | [`rgb`](https://crates.io/crates/rgb/0.8.53) | 0.8.53 | Kornel Lesiński, James Forster | MIT | [upstream](https://github.com/kornelski/rust-rgb) |
 | [`ring`](https://crates.io/crates/ring/0.17.14) | 0.17.14 | Not declared in crate metadata | Apache-2.0 AND ISC | [upstream](https://github.com/briansmith/ring) |
-| [`rmcp`](https://crates.io/crates/rmcp/3.9.0) | 3.9.0 | Not declared in crate metadata | Apache-2.0 | [upstream](https://github.com/modelcontextprotocol/rust-sdk/) |
-| [`rmcp-macros`](https://crates.io/crates/rmcp-macros/3.9.0) | 3.9.0 | Not declared in crate metadata | Apache-2.0 | [upstream](https://github.com/modelcontextprotocol/rust-sdk/) |
+| [`rmcp`](https://crates.io/crates/rmcp/3.12.0) | 3.12.0 | Not declared in crate metadata | Apache-2.0 | [upstream](https://github.com/modelcontextprotocol/rust-sdk/) |
+| [`rmcp-macros`](https://crates.io/crates/rmcp-macros/3.12.0) | 3.12.0 | Not declared in crate metadata | Apache-2.0 | [upstream](https://github.com/modelcontextprotocol/rust-sdk/) |
 | [`rustc-hash`](https://crates.io/crates/rustc-hash/2.1.3) | 2.1.3 | The Rust Project Developers | Apache-2.0 OR MIT | [upstream](https://github.com/rust-lang/rustc-hash) |
 | [`rustc_version`](https://crates.io/crates/rustc_version/0.4.1) | 0.4.1 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/djc/rustc-version-rs) |
 | [`rustix`](https://crates.io/crates/rustix/1.1.6) | 1.1.6 | Dan Gohman, Jakub Konka | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | [upstream](https://github.com/bytecodealliance/rustix) |
@@ -373,7 +373,9 @@ for the upstream browser, MCP, model, database and media projects.
 | [`try-lock`](https://crates.io/crates/try-lock/0.2.5) | 0.2.5 | Sean McArthur | MIT | [upstream](https://github.com/seanmonstar/try-lock) |
 | [`typed-path`](https://crates.io/crates/typed-path/0.12.4) | 0.12.4 | Chip Senkbeil | MIT OR Apache-2.0 | [upstream](https://github.com/chipsenkbeil/typed-path) |
 | [`typenum`](https://crates.io/crates/typenum/1.20.1) | 1.20.1 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/paholg/typenum) |
+| [`unicode-general-category`](https://crates.io/crates/unicode-general-category/1.1.0) | 1.1.0 | YesLogic Pty. Ltd. | Apache-2.0 | [upstream](https://github.com/yeslogic/unicode-general-category) |
 | [`unicode-ident`](https://crates.io/crates/unicode-ident/1.0.27) | 1.0.27 | David Tolnay | (MIT OR Apache-2.0) AND Unicode-3.0 | [upstream](https://github.com/dtolnay/unicode-ident) |
+| [`unicode-normalization`](https://crates.io/crates/unicode-normalization/0.1.26) | 0.1.26 | kwantam, Manish Goregaokar | (MIT OR Apache-2.0) AND Unicode-3.0 | [upstream](https://github.com/unicode-rs/unicode-normalization) |
 | [`unicode-normalization-alignments`](https://crates.io/crates/unicode-normalization-alignments/0.1.12) | 0.1.12 | Anthony MOI | MIT/Apache-2.0 | [upstream](https://github.com/n1t0/unicode-normalization) |
 | [`unicode-segmentation`](https://crates.io/crates/unicode-segmentation/1.13.3) | 1.13.3 | kwantam, Manish Goregaokar | MIT OR Apache-2.0 | [upstream](https://github.com/unicode-rs/unicode-segmentation) |
 | [`unicode-width`](https://crates.io/crates/unicode-width/0.2.2) | 0.2.2 | kwantam, Manish Goregaokar | MIT OR Apache-2.0 | [upstream](https://github.com/unicode-rs/unicode-width) |
@@ -411,9 +413,6 @@ for the upstream browser, MCP, model, database and media projects.
 | [`winapi-i686-pc-windows-gnu`](https://crates.io/crates/winapi-i686-pc-windows-gnu/0.4.0) | 0.4.0 | Peter Atashian | MIT/Apache-2.0 | [upstream](https://github.com/retep998/winapi-rs) |
 | [`winapi-util`](https://crates.io/crates/winapi-util/0.1.11) | 0.1.11 | Andrew Gallant | Unlicense OR MIT | [upstream](https://github.com/BurntSushi/winapi-util) |
 | [`winapi-x86_64-pc-windows-gnu`](https://crates.io/crates/winapi-x86_64-pc-windows-gnu/0.4.0) | 0.4.0 | Peter Atashian | MIT/Apache-2.0 | [upstream](https://github.com/retep998/winapi-rs) |
-| [`windows-core`](https://crates.io/crates/windows-core/0.62.2) | 0.62.2 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
-| [`windows-implement`](https://crates.io/crates/windows-implement/0.60.2) | 0.60.2 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
-| [`windows-interface`](https://crates.io/crates/windows-interface/0.59.3) | 0.59.3 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
 | [`windows-link`](https://crates.io/crates/windows-link/0.2.1) | 0.2.1 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
 | [`windows-registry`](https://crates.io/crates/windows-registry/0.6.1) | 0.6.1 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
 | [`windows-result`](https://crates.io/crates/windows-result/0.4.1) | 0.4.1 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/microsoft/windows-rs) |
