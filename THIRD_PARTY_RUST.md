@@ -314,7 +314,7 @@ for the upstream browser, MCP, model, database and media projects.
 | [`serde_core`](https://crates.io/crates/serde_core/1.0.229) | 1.0.229 | Erick Tryzelaar, David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/serde-rs/serde) |
 | [`serde_derive`](https://crates.io/crates/serde_derive/1.0.229) | 1.0.229 | Erick Tryzelaar, David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/serde-rs/serde) |
 | [`serde_derive_internals`](https://crates.io/crates/serde_derive_internals/0.30.0) | 0.30.0 | Erick Tryzelaar, David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/serde-rs/serde) |
-| [`serde_json`](https://crates.io/crates/serde_json/1.0.154) | 1.0.154 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/serde-rs/json) |
+| [`serde_json`](https://crates.io/crates/serde_json/1.0.157) | 1.0.157 | Not declared in crate metadata | MIT OR Apache-2.0 | [upstream](https://github.com/serde-rs/json) |
 | [`serde_repr`](https://crates.io/crates/serde_repr/0.1.21) | 0.1.21 | David Tolnay | MIT OR Apache-2.0 | [upstream](https://github.com/dtolnay/serde-repr) |
 | [`serde_urlencoded`](https://crates.io/crates/serde_urlencoded/0.7.1) | 0.7.1 | Anthony Ramine | MIT/Apache-2.0 | [upstream](https://github.com/nox/serde_urlencoded) |
 | [`sha2`](https://crates.io/crates/sha2/0.11.1) | 0.11.1 | RustCrypto Developers | MIT OR Apache-2.0 | [upstream](https://github.com/RustCrypto/hashes) |
